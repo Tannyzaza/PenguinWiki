@@ -1,0 +1,4 @@
+.text-outline {
+  color: white;
+  -webkit-text-stroke: 0.5px rgb(92, 92, 92);
+}

@@ -1,0 +1,86 @@
+.containeraccount{
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 44px;
+    gap: 160px
+}
+
+.login-form{
+    width: 320px;
+    height: auto;
+}
+
+.containeraccount h1{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.containeraccount hr{
+    margin-bottom: 32px;
+}
+
+.containeraccount p{
+    font-size: 14px;
+}
+
+.containeraccount h2{
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 24px;
+}
+
+.containeraccount input{
+    font-size: 16px;
+    padding: 4px;
+    width: 100%;
+    height: 32px;
+    margin-bottom: 4px;
+    border: black;
+}
+
+.containeraccount h3{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 32px;
+}
+
+.containeraccount h4{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.containeraccount h5{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.login-form button{
+    background-color: #3366cc;
+    font-size: 16px;
+    height: 42px;
+    color: white;
+    width: 100%;
+    margin-top: 32px;
+    border-radius: 2px;
+}
+
+.login-form button:hover{
+    background-color: #2851a2;
+}
+
+.btn-cre-acc {
+    border: #3366cc 1px solid;
+    color: #3366cc;
+    background-color: #f1f4fd;
+    margin: 0;
+}
+.btn-cre-acc:hover {
+    background-color: #d7e1ff;
+}
+
+
+.num-show{
+    text-align: center;
+}
